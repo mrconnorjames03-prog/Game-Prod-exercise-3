@@ -9,3 +9,9 @@ It's gonna be an isometric game, you're gonna take care of a farm/ You're gonna 
 Stardew valley is trash I've never heard of stardew valley before this games gonna be nothing like stardew valley, you're gonna have cows like I mentioned. Stardew Valley has cows but their not natural, their being fed pesticides and chemicals and our cows in our game are all natural cows, they make all kinds of milk. Dairy milk, Goat milk, Squirrel milk, Oat milk, Chocolate milk, AND strawberry milk. We've fed these cows lots of strawberry so they can make all natural strawberry milk. 
 
 You've never seen a farming game like this one. 
+
+
+
+We're updating the game it's gonna be the best expansion you've ever seen. Better then See of Sorrow or Shadow of the Erdtree. We're adding Horses to the game. Before you could only walk around you're farm but now you can ride these magestic steeds anywhere you want, in the limits of the game world of course. 
+
+There are 2 kinds of horse, their are fast horses and their are slow horses. Why would you ever choose the slow horses? I don't know but the world isn't a fair place. 
